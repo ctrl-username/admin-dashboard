@@ -4,165 +4,187 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Admin Dashboard</title>
+
 	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
+
         <div class="header">
-            <div class="search-bar">
-                <img src="./assets//icons/search.svg" alt="search icon" class="search-icon">
-                <input type="text" class="search-field">
-                <img src="./assets//icons/bell-ring.svg" alt="" class="notification-icon">
-                <img src="./assets/icons/morgan.svg" alt="" class="user-img">
-                <div class="user-name">Morgan Oakley</div>
-            </div>
-            <div class="greatings-bar">
-                <img src="./assets/icons/morgan.svg" alt="" class="big-profile-pic">
-                <div class="greetings-text">
-                    <p>Hi there,</p>
-                    <h1>Morgan Oakley (@morgan) </h1>
+            <div class="top-header">
+                <div class="search-bar">
+                    <img src="assets/icons/search.svg" alt="" class="icons search"> <input type="text">
                 </div>
 
-                <button class="action-buttons">New</button>
-                <button class="action-buttons">Upload</button>
-                <button class="action-buttons">Share</button>
+                <div class="notification-bar">
+                    <img src="assets/icons/bell-ring.svg" alt="" class="icons notification">
+                    <img src="assets/icons/morgan.svg" alt="" class="icons small-profile">
+                    <span>Morgan Oakley</span>
+                </div>
+                <div class="bottom-header">
+                    <div class="user-id">
+                        <img src="assets/icons/morgan.svg" alt="" class="icons">
+                        <div class="user-id-info">
+                            <span>
+                                Hi there
+                            </span>
+                            <h1>
+                                Morgan Oakley (@morgan)
+                            </h1>
+                        </div>
+
+                        <div class="user-actions">
+                            <button class="action-buttons">New</button>
+                            <button class="action-buttons">Upload</button>
+                            <button class="action-buttons">Share</button>
+                        </div>
+                    </div>
+                </div>
             </div>
+
+
         </div>
+
         <div class="sidebar">
-            <div class="sidebar-heading">
-                <img src="./assets/icons/dashboard.svg" alt="" class="dash-image">
-                <div class="sidebar-title">Dashboard</div>
+            <div class="sidebar-header">
+                <img src="assets/icons/dashboard.svg" alt="" class="icons brand">
+                <span class="sidebar-header-text">
+                    Dashboard
+                </span>
             </div>
 
-            <div class="sidebar-nav">
-                <img src="./assets/icons/home.svg" alt="" class="sidebar-icons"> <div>Home</div>
-                <img src="./assets/icons/profile.svg" alt="" class="sidebar-icons"> <div>Profile</div>
-                <img src="./assets/icons/message.svg" alt="" class="sidebar-icons"> <div>Messages</div>
-                <img src="./assets/icons/history.svg" alt="" class="sidebar-icons"> <div>History</div>
-                <img src="./assets/icons/tasks.svg" alt="" class="sidebar-icons"> <div>Tasks</div>
-                <img src="./assets/icons/communities.svg" alt="" class="sidebar-icons"> <div>Communities</div>
+            <div class="top-nav">
+                <ul>
+                    <li><a href=""><img src="assets/icons/home.svg" alt="" class="icons"> Home</a></li>
+                    <li><a href=""><img src="assets/icons/profile.svg" alt="" class="icons"> Profile</a></li>
+                    <li><a href=""><img src="assets/icons/message.svg" alt="" class="icons"> Messages</a></li>
+                    <li><a href=""><img src="assets/icons/history.svg" alt="" class="icons"> History</a></li>
+                    <li><a href=""><img src="assets/icons/tasks.svg" alt="" class="icons"> Tasks</a></li>
+                    <li><a href=""><img src="assets/icons/communities.svg" alt="" class="icons"> Communities</a></li>
+                </ul>
+            </div>
+
+            <div class="bottom-nav">
+                <ul>
+                    <li><a href=""><img src="assets/icons/settings.svg" alt="" class="icons"> Settings</a></li>
+                    <li><a href=""><img src="assets/icons/support.svg" alt="" class="icons"> Support</a></li>
+                    <li><a href=""><img src="assets/icons/privacy.svg" alt="" class="icons"> Privacy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card-canvas">
+            <div class="projects-content">
+                <div class="section-title"></div>
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
+
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
+
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
+
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
+
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
+
+                <div class="cards">
+                    <h3 class="cards-title">Super Cool Project</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum commodi nesciunt eaque exercitationem labore odio suscipit quis, sequi ipsam sint vitae facilis quasi placeat inventore repellendus ullam distinctio vel esse?</p>
+                    <div class="cards-action"><img src="assets/icons/favorite.svg" alt="" class="icons">
+                    <img src="assets/icons/view.svg" alt="" class="icons">
+                    <img src="assets/icons/share.svg" alt="" class="icons"></div>
+                </div>
 
             </div>
 
-            <div class="sidebar-options">
-                <img src="./assets/icons/settings.svg" alt="" class="sidebar-icons"> <div>Settings</div>
-                <img src="./assets/icons/support.svg" alt="" class="sidebar-icons"> <div>Support</div>
-                <img src="./assets/icons/privacy.svg" alt="" class="sidebar-icons"> <div>Privacy</div>
+            <div class="announcement-side-content">
+                <div class="section-title">
+                    Announcements
+                </div>
+                <div class="cards">
+                    <div class="announcement-slice">
+                        <h3 class="announcement-title">Site Maintenance</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, iure! Repudiandae aliquam laboriosam eius porro rerum quibusdam rem, commodi, aperiam explicabo dignissimos sint dicta nobis amet. Alias eos obcaecati laudantium.</p>
+                    </div>
+                    <div class="announcement-slice">
+                        <h3 class="announcement-title">Site Maintenance</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, iure! Repudiandae aliquam laboriosam eius porro rerum quibusdam rem, commodi, aperiam explicabo dignissimos sint dicta nobis amet. Alias eos obcaecati laudantium.</p>
+                    </div>
+                    <div class="announcement-slice">
+                        <h3 class="announcement-title">Site Maintenance</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate, iure! Repudiandae aliquam laboriosam eius porro rerum quibusdam rem, commodi, aperiam explicabo dignissimos sint dicta nobis amet. Alias eos obcaecati laudantium.</p>
+                    </div>
+
+                </div>
+                <div class="section-title">
+                    Trending
+                </div>
+
+                <div class="cards">
+                    <div class="trends">
+                        <img src="assets/icons/music-headphones-human.svg" alt="" class="icons trending">
+                        <div class="trends-text">
+                            <h4 class="trends">@tegan</h4>
+                            <p>World Peace Builder</p>
+                        </div>
+
+                        <div class="trends">
+                            <img src="assets/icons/morgan.svg" alt="" class="icons trending">
+                            <div class="trends-text">
+                                <h4 class="trends">@morgan</h4>
+                                <p>Super Cool Project</p>
+                            </div>
+
+                        </div>
+
+                        <div class="trends">
+                            <img src="assets/icons/dancing.svg" alt="" class="icons trending">
+                            <div class="trends-text">
+                                <h4 class="trends">@kendall</h4>
+                                <p>Life Changing App</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                </div>
             </div>
 
         </div>
-        <div class="card-grid">
-            <div class="projects-title">Your Projects</div>
-            <div class="card">
-                <div class="card-text">
 
-                    <div class="card-title">Super Cool Project</div>
-                    <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-                </div>
-                <div class="card-actions-icons">
-                    <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                    <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                    <img src="assets/icons/share.svg" alt="" class="card-actions">
-                </div>
-            </div>
-            <div class="card">  <div class="card-text">
 
-                <div class="card-title">Super Cool Project</div>
-                <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-            </div>
-            <div class="card-actions-icons">
-                <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                <img src="assets/icons/share.svg" alt="" class="card-actions">
-            </div></div>
-            <div class="card">  <div class="card-text">
-
-                <div class="card-title">Super Cool Project</div>
-                <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-            </div>
-            <div class="card-actions-icons">
-                <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                <img src="assets/icons/share.svg" alt="" class="card-actions">
-            </div></div>
-            <div class="card">  <div class="card-text">
-
-                <div class="card-title">Super Cool Project</div>
-                <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-            </div>
-            <div class="card-actions-icons">
-                <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                <img src="assets/icons/share.svg" alt="" class="card-actions">
-            </div></div>
-            <div class="card">  <div class="card-text">
-
-                <div class="card-title">Super Cool Project</div>
-                <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-            </div>
-            <div class="card-actions-icons">
-                <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                <img src="assets/icons/share.svg" alt="" class="card-actions">
-            </div></div>
-            <div class="card">  <div class="card-text">
-
-                <div class="card-title">Super Cool Project</div>
-                <p>Sed tempus ut Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem, similique necessitatibus laudantium animi cumque voluptatum! Dolor voluptatibus provident consequuntur! Quos nihil necessitatibus beatae culpa sunt quia vero ab. Iure, omnis!</p>
-            </div>
-            <div class="card-actions-icons">
-                <img src="./assets/icons/favorite.svg" alt="" class="card-actions">
-                <img src="./assets/icons/view.svg" alt="" class="card-actions">
-                <img src="assets/icons/share.svg" alt="" class="card-actions">
-            </div></div>
-
-            <div class="projects-title">Announcements</div>
-            <div class="card">
-                <div class="announcements">
-                    <div class="announcements-title">Site Maintenance</div>
-                    <div class="announcements-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo soluta repudiandae voluptatum vel minima minus sunt iure ratione, veniam consequatur a amet? Mollitia, sequi? A velit placeat debitis deserunt vitae?</div>
-                </div>
-                <div class="announcements">
-                    <div class="announcements-title">Site Maintenance</div>
-                    <div class="announcements-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo soluta repudiandae voluptatum vel minima minus sunt iure ratione, veniam consequatur a amet? Mollitia, sequi? A velit placeat debitis deserunt vitae?</div>
-                </div>
-                <div class="announcements">
-                    <div class="announcements-title">Site Maintenance</div>
-                    <div class="announcements-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo soluta repudiandae voluptatum vel minima minus sunt iure ratione, veniam consequatur a amet? Mollitia, sequi? A velit placeat debitis deserunt vitae?</div>
-                </div>
-            </div>
-            <div class="projects-title">Trending</div>
-            <div class="card">
-                <img src="./assets/icons/snow.svg" alt="" class="trending-pic">
-                <div class="user-info">
-                    <p class="title">@tegan</p>
-                    <p class="subtitle">
-                        World Peace Builder
-                    </p>
-                </div>
-                <img src="./assets/icons/music-headphones-human.svg" alt="" class="trending-pic">
-                <div class="user-info">
-                    <p class="title">@kendall</p>
-                    <p class="subtitle">
-                        Life Changing App
-                    </p>
-                </div>
-                <img src="./assets/icons/morgan.svg" alt="" class="trending-pic">
-                <div class="user-info">
-                    <p class="title">@morgan</p>
-                    <p class="subtitle">
-                        Super Cool Project
-                    </p>
-                </div>
-                <img src="./assets/icons/dancing.svg" alt="" class="trending-pic">
-                <div class="user-info">
-                    <p class="title">@alex</p>
-                    <p class="subtitle">
-                        No Traffic Maker
-                    </p>
-                </div>
-            </div>
-        </div>
     </div>
 
 </body>
