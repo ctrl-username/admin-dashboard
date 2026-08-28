@@ -6,6 +6,7 @@
 :root {
   --side-bar-bg: #1992d4;
   --header-bg: #fff;
+  --accent-grey: #e2e8f0;
   --default-font: roboto;
 
 }
@@ -45,11 +46,52 @@ img {
   display: grid;
   grid-template-rows: auto auto;
   align-content: center;
+padding: 10px 50px;
 }
 
 .header .top-header {
   display: grid;
-  grid-template-columns: 4fr 1fr;
+  padding-top: 20px;
+  grid-template-columns: 7fr 2fr;
+}
+
+.search-bar{
+    display: grid;
+grid-template-columns: 40px 690px;
+
+}
+.search-bar > * {
+    align-self: center;
+}
+
+.search-bar input{
+    border-radius: 16px;
+        height:30px;
+    border-style: none;
+    background-color: var(--accent-grey) ;
+}
+
+.notification-bar{
+    display:grid;
+    grid-template-columns: 1fr 1fr 5fr;
+    column-gap: 20px;
+}
+
+.notification-bar > *{
+    align-self: center;
+}
+
+.notification-bar span{
+    font-size: 20px;
+font-weight: 600;
+
+
+
+}
+.small-profile{
+    width: 50px;
+    border-radius: 50%;
+    background-color: #facc15;
 }
 
 .header .bottom-header {
